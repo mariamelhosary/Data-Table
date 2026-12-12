@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IEEE Branch Members — Sortable & Paginated Table</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Student Branch Roster</h1>
+      <p>Click any column header to sort ascending or descending.</p>
+    </header>
+
+    <div class="table-wrapper">
+      <table id="membersTable">
+        <thead>
+          <tr>
+            <th data-sort="name" tabindex="0">Name <span class="indicator">↕</span></th>
+            <th data-sort="committee" tabindex="0">Committee <span class="indicator">↕</span></th>
+            <th data-sort="role" tabindex="0">Role <span class="indicator">↕</span></th>
+            <th data-sort="tasksCompleted" tabindex="0">Tasks <span class="indicator">↕</span></th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+
+    <div class="pagination-bar">
+      <button id="prevBtn" type="button">Previous</button>
+      <span id="pageInfo" aria-live="polite">Page 1 of 1</span>
+      <button id="nextBtn" type="button">Next</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
